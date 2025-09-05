@@ -6,72 +6,71 @@ const textoResultado = document.querySelector(".texto-resultado");
 
 const perguntas = [
     {
-        enunciado: "Assim que saiu da escola você se depara com uma nova tecnologia, um chat que consegue responder todas as dúvidas que uma pessoa pode ter, ele também gera imagens e áudios hiper-realistas. Qual o primeiro pensamento?",
+        enunciado: "Você acaba de encontrar um novo aplicativo de realidade aumentada. Qual é sua reação inicial?",
         alternativas: [
             {
-                texto: "Isso é assustador!",
-                afirmacao: "No início ficou com medo do que essa tecnologia pode fazer. "
+                texto: "Parece muito interessante, quero aprender a usar!",
+                afirmacao: "Você ficou curioso e decidiu explorar todas as possibilidades da tecnologia."
             },
             {
-                texto: "Isso é maravilhoso!",
-                afirmacao: "Quis saber como usar IA no seu dia a dia."
+                texto: "Isso parece ser uma distração, não vejo muita utilidade.",
+                afirmacao: "Você ficou cético, achando que é só mais uma moda passageira."
             }
         ]
     },
     {
-        enunciado: "Com a descoberta desta tecnologia, chamada Inteligência Artificial, uma professora de tecnologia da escola decidiu fazer uma sequência de aulas sobre esta tecnologia. No fim de uma aula ela pede que você escreva um trabalho sobre o uso de IA em sala de aula. Qual atitude você toma?",
+        enunciado: "Durante uma aula de matemática, o professor pede que você use uma ferramenta digital para ajudar a resolver um problema complexo. O que você faz?",
         alternativas: [
             {
-                texto: "Utiliza uma ferramenta de busca na internet que utiliza IA para que ela ajude a encontrar informações relevantes para o trabalho e explique numa linguagem que facilite o entendimento.",
-                afirmacao: "Conseguiu utilizar a IA para buscar informações úteis."
+                texto: "Eu aceito a sugestão do professor e uso o aplicativo para facilitar o cálculo.",
+                afirmacao: "Você se sentiu mais confiante ao usar a tecnologia para resolver questões difíceis."
             },
             {
-                texto: "Escreve o trabalho com base nas conversas que teve com colegas, algumas pesquisas na internet e conhecimentos próprios sobre o tema.",
-                afirmacao: "Sentiu mais facilidade em utilizar seus próprios recursos para escrever seu trabalho."
+                texto: "Eu prefiro resolver sozinho sem a ajuda de tecnologias, acho que aprendo melhor assim.",
+                afirmacao: "Você acredita que a prática tradicional é a melhor maneira de aprender."
             }
         ]
     },
     {
-        enunciado: "Após a elaboração do trabalho escrito, a professora realizou um debate entre a turma para entender como foi realizada a pesquisa e escrita. Nessa conversa também foi levantado um ponto muito importante: como a IA impacta o trabalho do futuro. Nesse debate, como você se posiciona?",
+        enunciado: "Depois de uma discussão em grupo sobre o uso de IA na educação, qual é sua posição sobre o impacto da tecnologia no futuro?",
         alternativas: [
             {
-                texto: "Defende a ideia de que a IA pode criar novas oportunidades de emprego e melhorar habilidades humanas.",
-                afirmacao: "Vem impulsionando a inovação na área de IA e luta para abrir novos caminhos profissionais com IA."
+                texto: "A IA vai revolucionar o ensino, tornando-o mais acessível e eficiente para todos.",
+                afirmacao: "Você acredita que a tecnologia tem o poder de transformar positivamente a educação."
             },
             {
-                texto: "Me preocupo com as pessoas que perderão seus empregos para máquinas e defendem a importância de proteger os trabalhadores.",
-                afirmacao: "Sua preocupação com as pessoas motivou a criar um grupo de estudos entre trabalhadores para discutir meios de utilização de IA de forma ética."
+                texto: "Eu me preocupo com a perda do contato humano e da aprendizagem prática, acho que deve haver equilíbrio.",
+                afirmacao: "Você acha que, embora a IA tenha vantagens, a educação tradicional ainda é essencial."
             }
         ]
     },
     {
-        enunciado: "Ao final da discussão, você precisou criar uma imagem no computador que representasse o que pensa sobre IA. E agora?",
+        enunciado: "Durante uma atividade de arte na escola, você tem a opção de criar uma obra utilizando uma IA que gera pinturas. O que você faz?",
         alternativas: [
             {
-                texto: "Criar uma imagem utilizando uma plataforma de design como o Paint.",
-                afirmacao: "Notou também que muitas pessoas não sabem ainda utilizar as ferramentas tradicionais e decidiu compartilhar seus conhecimentos de design utilizando ferramentas de pintura digital para iniciantes."
+                texto: "Eu crio uma pintura com a IA e a uso como inspiração para minha própria obra.",
+                afirmacao: "Você usou a tecnologia como uma ferramenta criativa para complementar seu trabalho."
             },
             {
-                texto: "Criar uma imagem utilizando um gerador de imagem de IA.",
-                afirmacao: "Acelerou o processo de criação de trabalhos utilizando geradores de imagem e agora consegue ensinar pessoas que sentem dificuldades em desenhar manualmente como utilizar também!"
+                texto: "Prefiro criar minha pintura à mão, pois sinto que o toque humano faz toda a diferença.",
+                afirmacao: "Você acredita que a arte feita à mão tem um valor único que a tecnologia não pode replicar."
             }
         ]
     },
     {
-        enunciado: "Você tem um trabalho em grupo de biologia para entregar na semana seguinte, o andamento do trabalho está um pouco atrasado e uma pessoa do seu grupo decidiu fazer com ajuda da IA. O problema é que o trabalho está totalmente igual ao do chat. O que você faz? ",
+        enunciado: "Você e seus colegas estão preparando um projeto de ciências. Um deles decide usar uma IA para criar todo o conteúdo. Como você reage?",
         alternativas: [
             {
-                texto: "Escrever comandos para o chat é uma forma de contribuir com o trabalho, por isso não é um problema utilizar o texto inteiro.",
-                afirmacao: "Infelizmente passou a utilizar a IA para fazer todas suas tarefas e agora se sente dependente da IA para tudo."
+                texto: "Isso pode facilitar o trabalho, mas eu também faria uma revisão para garantir que tudo está correto.",
+                afirmacao: "Você entende o valor da IA, mas acredita que o toque humano é fundamental para um trabalho completo."
             },
             {
-                texto: "O chat pode ser uma tecnologia muito avançada, mas é preciso manter a atenção pois toda máquina erra, por isso revisar o trabalho e contribuir com as perspectivas pessoais é essencial.",
-                afirmacao: "Percebeu que toda IA reproduz orientações baseadas na empresa que programou e muito do que o chat escrevia não refletia o que pensava e por isso sabe que os textos gerados pela IA devem servir como auxílio e não resultado final. "
+                texto: "Eu acho que devemos fazer tudo nós mesmos, sem depender de IA para que o trabalho tenha mais autenticidade.",
+                afirmacao: "Você valoriza o esforço humano e prefere não usar tecnologias que façam o trabalho por você."
             }
         ]
     },
 ];
-
 
 let atual = 0;
 let perguntaAtual;
@@ -105,7 +104,7 @@ function respostaSelecionada(opcaoSelecionada) {
 }
 
 function mostraResultado() {
-    caixaPerguntas.textContent = "Em 2049...";
+    caixaPerguntas.textContent = "No futuro...";
     textoResultado.textContent = historiaFinal;
     caixaAlternativas.textContent = "";
 }
