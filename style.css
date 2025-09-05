@@ -1,0 +1,51 @@
+:root {
+    --cor-fundo: #2C3E50; /* Fundo mais suave e moderno */
+    --cor-principal: #34495E; /* Tom de azul escuro */
+    --cor-secundaria: #1ABC9C; /* Verde água suave */
+    --cor-destaque: #E74C3C; /* Vermelho vibrante para destaque */
+    --cor-texto: #ECF0F1; /* Texto claro para bom contraste */
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Arial', sans-serif;
+}
+
+.caixa-principal {
+    background-color: var(--cor-principal);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    color: var(--cor-destaque);
+    font-size: 2em;
+}
+
+button {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto);
+    border: none;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 10px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+button:hover {
+    background-color: var(--cor-destaque);
+    color: var(--cor-principal);
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.95); /* Um efeito de "pressionar" no botão */
+}
